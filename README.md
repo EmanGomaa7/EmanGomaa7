@@ -1,77 +1,80 @@
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&duration=3000&pause=1000&color=9B8AC4&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Eman+Gomaa+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%92%BB;Exploring+Cybersecurity+%F0%9F%94%90;Always+Learning+Something+New+%E2%9C%A8)
 
-# 💜 Computer Science Student | C++ Learner | Aspiring Cybersecurity Enthusiast
 
-*Learning, building, and exploring the world of technology.*
+<div align="center">
 
----
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=9B8AC4&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Eman+Gomaa;Computer+Science+Student;Aspiring+Cybersecurity+Enthusiast" alt="Typing SVG" />
+</a>
 
-### 🌷 About Me
+</div>
 
-- 🎓 Computer Science student.
-- 💻 Interested in coding and problem-solving.
-- 🔐 Starting my journey in Cybersecurity.
-- 🐍 Currently learning Python.
-- 🧩 Enjoy exploring how systems and technologies work.
-- ✨ Always curious and willing to learn something new.
+# Computer Science Student | C++ Learner | Aspiring Cybersecurity Enthusiast
 
----
+### 👩‍💻 About Me
+
+- 🎓 I'm a Computer Science student.
+- 💻 I enjoy coding and solving programming problems.
+- 🔐 I'm starting my journey in Cybersecurity.
+- 🌱 Currently learning Python and exploring computer systems.
+- ✨ Always curious to learn new technologies and improve my skills.
 
 ### 🛠️ Languages & Tools
 
-![C++](https://skillicons.dev/icons?i=cpp)
-![Java](https://skillicons.dev/icons?i=java)
-![Python](https://skillicons.dev/icons?i=python)
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![Linux](https://skillicons.dev/icons?i=linux)
-![CLion](https://skillicons.dev/icons?i=clion)
-![VS Code](https://skillicons.dev/icons?i=vscode)
-
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,mysql,git,github,linux,clion,vscode" />
+</p>
 
 ### 📚 What I'm Learning
 
 | Area | Topics |
 |---|---|
-| 🧠 Programming | Fundamentals & OOP using C++ |
-| 📊 Problem Solving | Data Structures & Algorithms |
-| 🗄️ Databases | Database Systems & SQL |
-| ☕ Java | Programming Using Java |
-| ⚙️ Software Engineering | Basics & Methodologies |
-| 🐍 Python | Beginner |
-| 🔐 Cybersecurity | Fundamentals |
-| 🐧 Linux | Linux Commands & CLI |
-| 🌐 Networking | Networking Fundamentals |
-
----
+| Programming | C++ Fundamentals & OOP |
+| Problem Solving | Data Structures & Algorithms |
+| Databases | Database Fundamentals & SQL |
+| Programming Languages | Java |
+| Software Engineering | Software Engineering Fundamentals |
+| Python | Python Basics |
+| Cybersecurity | Cybersecurity Fundamentals |
+| Linux | Linux Commands & CLI |
+| Networking | Networking Fundamentals |
 
 ### 🎯 Areas of Interest
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-E6DDF5?style=for-the-badge&logo=hackthebox&logoColor=755A9B)
-![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-E6DDF5?style=for-the-badge&logo=kalilinux&logoColor=755A9B)
-![Red Teaming](https://img.shields.io/badge/Red_Teaming-E6DDF5?style=for-the-badge&logo=target&logoColor=755A9B)
-![Problem Solving](https://img.shields.io/badge/Problem_Solving-E6DDF5?style=for-the-badge&logo=leetcode&logoColor=755A9B)
+<p>
+  <img src="https://img.shields.io/badge/Cybersecurity-9B8AC4?style=flat-square&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Programming-8B7BB5?style=flat-square&logo=codeforces&logoColor=white" />
+  <img src="https://img.shields.io/badge/Problem_Solving-A99BCB?style=flat-square&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-7665A8?style=flat-square&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Networking-8E82B8?style=flat-square&logo=cisco&logoColor=white" />
+</p>
 
----
+### 💻 Practice Platforms
 
-### 🏆 Practice Platforms
-
-[![Codeforces](https://img.shields.io/badge/Codeforces-Problem_Solving-D9E7F5?style=for-the-badge&logo=codeforces&logoColor=416A91)](https://codeforces.com)
-
-[![VJudge](https://img.shields.io/badge/VJudge-Competitive_Programming-F5E5D5?style=for-the-badge)](https://vjudge.net)
-
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Cybersecurity-EADCF3?style=for-the-badge&logo=tryhackme&logoColor=8055A0)](https://tryhackme.com)
-
----
+<p>
+  <a href="https://codeforces.com/">
+    <img src="https://img.shields.io/badge/Codeforces-9B8AC4?style=for-the-badge&logo=codeforces&logoColor=white" />
+  </a>
+  <a href="https://vjudge.net/">
+    <img src="https://img.shields.io/badge/VJudge-8B7BB5?style=for-the-badge&logo=codeforces&logoColor=white" />
+  </a>
+  <a href="https://tryhackme.com/">
+    <img src="https://img.shields.io/badge/TryHackMe-A99BCB?style=for-the-badge&logo=tryhackme&logoColor=white" />
+  </a>
+</p>
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=EmanGomaa7&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=9B83C5&icon_color=9B83C5&text_color=666666)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=EmanGomaa7&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=9B83C5&text_color=666666)
+<img src="https://streak-stats.demolab.com?user=EmanGomaa7&hide_border=true&background=050B18&ring=9B8CFF&fire=9BB8FF&currStreakLabel=9BB8FF&sideLabels=DCE6F5&currStreakNum=DCE6F5&sideNums=DCE6F5&dates=8290AA" />
+
+</div>
 
 ---
 
-✨ *"Learning never stops, and every line of code is a new step forward."* ✨
+<div align="center">
+
+✨ *Learning never stops, and every line of code is a new step forward.* ✨
+
+</div>
+
